@@ -16,7 +16,6 @@ import {
   Sparkles,
 } from "lucide-react";
 
-const videoSrc = "/finalApple.mp4";
 const basePrice = 399;
 const proPrice = 499;
 
@@ -122,6 +121,67 @@ function FeatureCard({ icon: Icon, title, text }) {
       <h3 className="text-xl font-semibold tracking-tight text-black">{title}</h3>
       <p className="mt-3 text-base leading-7 text-black/60">{text}</p>
     </motion.div>
+  );
+}
+
+function AppleHeroPoster() {
+  return (
+    <div className="relative aspect-[9/16] overflow-hidden rounded-[2rem] bg-zinc-950">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_18%,rgba(255,255,255,0.40),transparent_30%),radial-gradient(circle_at_70%_62%,rgba(120,180,230,0.24),transparent_32%),linear-gradient(180deg,#111_0%,#050505_100%)]" />
+      <div className="absolute inset-0 opacity-[0.10] bg-[linear-gradient(90deg,#fff_0_1px,transparent_1px),linear-gradient(180deg,#fff_0_1px,transparent_1px)] bg-[length:44px_44px]" />
+      <div className="absolute left-7 top-8 z-20 rounded-2xl bg-black/30 p-4 backdrop-blur-sm">
+        <div className="text-xs font-semibold uppercase tracking-[0.24em] text-white/58">Vision AI</div>
+        <div className="mt-2 max-w-[12rem] text-4xl font-semibold uppercase leading-[0.9] tracking-[-0.05em] text-white">
+          Move with context
+        </div>
+      </div>
+      <div className="absolute right-7 top-8 z-20 grid gap-2">
+        {[Languages, Navigation, Eye].map((Icon, index) => (
+          <div key={index} className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/10 text-white backdrop-blur-xl">
+            <Icon className="h-5 w-5" />
+          </div>
+        ))}
+      </div>
+
+      <div className="absolute bottom-[18%] left-1/2 z-10 h-[58%] w-[72%] -translate-x-1/2">
+        <div className="absolute left-1/2 top-[4%] h-[30%] w-[38%] -translate-x-1/2 rounded-[46%_46%_44%_44%] bg-[linear-gradient(135deg,#d7a37f,#f2c2a0_50%,#8d5a42)] shadow-[inset_0_10px_20px_rgba(255,255,255,0.22),0_24px_50px_rgba(0,0,0,0.45)]" />
+        <div className="absolute left-1/2 top-0 h-[15%] w-[48%] -translate-x-1/2 rounded-[55%_55%_36%_36%] bg-[linear-gradient(135deg,#201c1c,#050505)] shadow-[0_16px_30px_rgba(0,0,0,0.38)]" />
+        <div className="absolute left-1/2 top-[18%] z-20 h-[12%] w-[60%] -translate-x-1/2">
+          <div className="absolute left-[8%] top-0 h-full w-[37%] rounded-[36%] border-[7px] border-black bg-[linear-gradient(135deg,rgba(255,255,255,0.9),rgba(165,205,235,0.52),rgba(20,25,34,0.68))] shadow-[0_14px_26px_rgba(0,0,0,0.32)]" />
+          <div className="absolute right-[8%] top-0 h-full w-[37%] rounded-[36%] border-[7px] border-black bg-[linear-gradient(135deg,rgba(255,255,255,0.9),rgba(165,205,235,0.52),rgba(20,25,34,0.68))] shadow-[0_14px_26px_rgba(0,0,0,0.32)]" />
+          <div className="absolute left-1/2 top-[40%] h-[9px] w-[16%] -translate-x-1/2 rounded-full bg-black" />
+          <div className="absolute left-[-7%] top-[39%] h-[8px] w-[18%] rounded-full bg-black" />
+          <div className="absolute right-[-7%] top-[39%] h-[8px] w-[18%] rounded-full bg-black" />
+        </div>
+        <div className="absolute left-[38%] top-[32%] h-[9%] w-[24%] rounded-b-full bg-[linear-gradient(135deg,#d7a37f,#f2c2a0)]" />
+        <div className="absolute left-1/2 top-[38%] h-[56%] w-[84%] -translate-x-1/2 rounded-[42%_42%_18%_18%] bg-[linear-gradient(135deg,#f5f5f7,#bfc1c2_48%,#202124)] shadow-[inset_0_18px_32px_rgba(255,255,255,0.55),0_32px_70px_rgba(0,0,0,0.50)]" />
+        <div className="absolute left-1/2 top-[58%] z-20 h-12 w-10 -translate-x-1/2 text-black/65">
+          <div className="absolute left-[32%] top-0 h-3 w-5 -rotate-[28deg] rounded-[80%_20%_80%_20%] bg-black/65" />
+          <div className="absolute left-1/2 top-3 h-8 w-7 -translate-x-1/2 rounded-[55%_45%_48%_52%] bg-black/65" />
+          <div className="absolute right-0 top-5 h-4 w-3 rounded-full bg-[#d8d9dc]" />
+        </div>
+        <div className="absolute left-[8%] top-[48%] h-[36%] w-[18%] rotate-[18deg] rounded-full bg-[linear-gradient(135deg,#f5f5f7,#8f9298)]" />
+        <div className="absolute right-[8%] top-[48%] h-[36%] w-[18%] rotate-[-18deg] rounded-full bg-[linear-gradient(135deg,#f5f5f7,#8f9298)]" />
+      </div>
+
+      <div className="absolute left-7 top-[45%] z-30 rounded-2xl border border-white/10 bg-black/50 px-4 py-3 text-sm font-semibold text-white shadow-2xl backdrop-blur-xl">
+        Translate menu
+      </div>
+      <div className="absolute right-7 top-[54%] z-30 rounded-2xl border border-white/10 bg-white/85 px-4 py-3 text-sm font-semibold text-black shadow-2xl backdrop-blur-xl">
+        Turn left 80m
+      </div>
+      <div className="absolute inset-x-0 bottom-0 z-30 h-[38%] bg-gradient-to-t from-black via-black/70 to-transparent" />
+      <div className="absolute inset-x-7 bottom-7 z-40 flex items-end justify-between gap-4">
+        <div>
+          <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/42">AI travel layer</div>
+          <div className="mt-1 text-xl font-semibold text-white">Live view</div>
+        </div>
+        <div className="max-w-[9rem] text-right text-xs font-semibold leading-5 text-white/54">
+          Translation, routes and context in your field of view.
+        </div>
+      </div>
+      <div className="pointer-events-none absolute inset-3 rounded-[2rem] ring-1 ring-white/10" />
+    </div>
   );
 }
 
@@ -432,10 +492,7 @@ export default function AppleAIGlassesLanding() {
           <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.15, duration: 0.9 }} className="relative">
             <div className="absolute -inset-8 rounded-[3rem] bg-white/10 blur-3xl" />
             <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-white/[0.04] p-3 shadow-[0_50px_140px_rgba(0,0,0,0.55)] backdrop-blur-xl">
-              <div className="aspect-[9/16] overflow-hidden rounded-[2rem] bg-zinc-950">
-                <video className="h-full w-full object-cover" src={videoSrc} autoPlay muted loop playsInline />
-                <div className="pointer-events-none absolute inset-3 rounded-[2rem] ring-1 ring-white/10" />
-              </div>
+              <AppleHeroPoster />
             </div>
           </motion.div>
         </div>
